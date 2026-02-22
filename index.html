@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Web Programming - Beginner Tutorial</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>🌐 Welcome to Web Programming!</h1>
+        <p class="subtitle">A simple interactive tutorial for beginners</p>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Counter Section -->
+        <section class="card">
+            <h2>1. JavaScript Counter</h2>
+            <p>Click the buttons to change the number:</p>
+            <div class="counter-container">
+                <button id="decreaseBtn" class="btn btn-danger">-</button>
+                <span id="counterDisplay" class="counter">0</span>
+                <button id="increaseBtn" class="btn btn-success">+</button>
+            </div>
+            <button id="resetBtn" class="btn btn-secondary">Reset</button>
+        </section>
+
+        <!-- Color Changer Section -->
+        <section class="card">
+            <h2>2. Background Color Changer</h2>
+            <p>Click the button to change the background color:</p>
+            <button id="colorBtn" class="btn btn-primary">Change Color</button>
+            <p id="colorInfo" class="color-info">Current color: Default</p>
+        </section>
+
+        <!-- Form Section -->
+        <section class="card">
+            <h2>3. Interactive Form</h2>
+            <p>Enter your name and see a personalized message:</p>
+            <form id="nameForm">
+                <input 
+                    type="text" 
+                    id="nameInput" 
+                    placeholder="Enter your name"
+                    required
+                >
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+            <div id="greetingMessage" class="greeting"></div>
+        </section>
+
+        <!-- List Section -->
+        <section class="card">
+            <h2>4. Dynamic List</h2>
+            <p>Add items to a list dynamically:</p>
+            <div class="list-container">
+                <input 
+                    type="text" 
+                    id="listInput" 
+                    placeholder="Enter an item"
+                >
+                <button id="addBtn" class="btn btn-primary">Add Item</button>
+            </div>
+            <ul id="itemList" class="item-list"></ul>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Made with ❤️ for learning web programming</p>
+        <p>Open the browser console (F12) to see JavaScript in action!</p>
+    </footer>
+
+    <!-- Link to JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
